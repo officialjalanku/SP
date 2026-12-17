@@ -1,0 +1,6 @@
+{
+  "name": "Pencari Proyek M41",
+  "description": "Widget pencarian desktop ringan dan cepat untuk mencari folder proyek berdasarkan nama dengan riwayat pencarian dan penyimpanan lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
